@@ -10,12 +10,12 @@ TRAMADATA += "ANA:" + analogData + ",";
 TRAMADATA += "LIC:" + licor;
 TRAMADATA += "]";
 
-analogData = A01:valor,A02:valor,...
-licor = celltemp:valor,
+analogData = [A01:valor,A02:valor,...]
+licor = [celltemp:valor,
         cellpres:valor,
         co2:valor,
         co2abs:valor,
         ivolt:valor,
-        raw:valor
+        raw:valor]
 
 
